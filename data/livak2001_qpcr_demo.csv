@@ -1,0 +1,7 @@
+sample,group,target_ct,ref_ct
+C1,control,24.1,18.2
+C2,control,24.3,18.1
+C3,control,24.0,18.3
+T1,treated,22.4,18.2
+T2,treated,22.6,18.3
+T3,treated,22.2,18.1
